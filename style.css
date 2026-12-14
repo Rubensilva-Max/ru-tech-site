@@ -1483,3 +1483,275 @@ img {
   }
      }
    
+/* ==========================================
+   RU TECH — AJUSTES DEFINITIVOS MOBILE
+========================================== */
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* TABLETS E CELULARES */
+
+@media (max-width: 1000px) {
+
+  .container {
+    width: calc(100% - 36px);
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .section {
+    padding: 76px 0;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 125px 0 65px;
+  }
+
+  .hero-container {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(43px, 10vw, 60px);
+    line-height: 1.06;
+    letter-spacing: -2.5px;
+    overflow-wrap: break-word;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: auto;
+    min-height: 320px;
+    aspect-ratio: 4 / 3;
+    margin: 0;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .floating-panel {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: calc(100% - 24px);
+  }
+
+  .about-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .about-symbol,
+  .symbol-box {
+    width: 100%;
+  }
+
+  .symbol-box {
+    min-height: 230px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .service-card {
+    width: 100%;
+    min-height: auto;
+    padding: 25px 22px;
+  }
+
+  .feature {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+  }
+
+  .feature-background,
+  .feature-overlay {
+    position: absolute;
+    inset: 0;
+  }
+
+  .feature-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .feature-container {
+    width: calc(100% - 36px);
+    max-width: 540px;
+    padding: 75px 0;
+  }
+
+  .feature-container h2 {
+    font-size: clamp(38px, 9vw, 52px);
+    line-height: 1.08;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .project-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .project-image {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    min-height: 260px;
+    overflow: hidden;
+    border-radius: 15px;
+  }
+
+  .project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .project-info {
+    padding-top: 15px;
+  }
+
+  .process-item {
+    gap: 14px;
+    padding: 24px 0;
+  }
+
+  .contact-box {
+    width: 100%;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    border-radius: 18px;
+  }
+
+  .contact-box form {
+    width: 100%;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .form-group {
+    width: 100%;
+    min-width: 0;
+    margin-bottom: 20px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-height: 56px;
+    padding: 16px;
+    box-sizing: border-box;
+    font-size: 16px;
+    border-radius: 10px;
+  }
+
+  .form-group textarea {
+    min-height: 130px;
+  }
+
+  .submit-button {
+    width: 100%;
+    min-height: 58px;
+  }
+
+  .contact-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 28px;
+  }
+
+  .footer-main {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+/* CELULARES ESTREITOS */
+
+@media (max-width: 380px) {
+
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .contact-box {
+    padding: 25px 16px;
+  }
+
+  .project-image {
+    min-height: 230px;
+  }
+}
+
+/* TELAS GRANDES: EVITA ELEMENTOS DESPROPORCIONAIS */
+
+@media (min-width: 1001px) {
+
+  .project-image {
+    min-height: 300px;
+  }
+
+  .project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+   }
+   
